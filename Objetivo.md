@@ -1,0 +1,1 @@
+O propósito do projeto Cuidar-Bem é desenvolver uma ferramenta que auxilie os usuários na organização da rotina de cuidados com idosos, permitindo o gerenciamento de medicamentos e da saúde por meio de lembretes e informações claras e de fácil acesso.
