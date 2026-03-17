@@ -1,8 +1,5 @@
 # Cuidar-Bem
 
-O Cuidar-Bem é uma proposta de aplicação voltada para auxiliar no cuidado com a saúde,
-principalmente para idosos. O sistema busca facilitar o controle de medicamentos,
-lembretes de horários e acompanhamento básico da saúde.
+O sistema tem como objetivo auxiliar idosos no controle e compreensão de suas receitas médicas. 
 
-O objetivo é oferecer uma solução simples e acessível que ajude usuários a manter
-uma rotina de cuidados mais organizada e segura.
+Pensando na dificuldade de idosos em compreender os termos técnicos de receitas médicas, a plataforma web foi criada para facilitar o controle e entedimento de receitas.
