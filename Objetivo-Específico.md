@@ -1,2 +1,0 @@
-O propósito do projeto Cuidar-Bem é desenvolver um sistema web capaz de cadastrar receitas médicas, simplificar suas instruções, gerar um checklist diário com horários do consumo dos medicamentos e permitir o acompanhamento e registro do uso, auxiliando idosos na adesão correta ao tratamento.
-O intuito é tornar o processo de controle de medicamentos mais simples, claro e acessível, especialmente para idosos.
