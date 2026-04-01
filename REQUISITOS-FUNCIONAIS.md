@@ -3,16 +3,18 @@
 * O sistema deve permitir que o usuário cadastre as receitas médicas com o nome, quantidade e horário do medicamento. 
 * Classificação: Funcional 
 * Referência: Usuário 5, premissas.
- 
-****Critério de aceitação:****
 
- Cenário: Cadastro de receita com receita com dados corretos. 
+**Critério de aceitação:**
+
+ ``` gherkin
 
 Dado que o usuário está na tela de cadastro
  
 Quando ele preencher os dados da receita corretamente
 
-Então o sistema deve salvar a receita com sucess. 
+Então o sistema deve salvar a receita com sucess.
+```
+
 
 # RF2 
 **Simplificação das instruções**
@@ -20,14 +22,15 @@ Então o sistema deve salvar a receita com sucess.
 * Classificação: Funcional 
 * Referência: Usuário 2, Premissas. 
 
-****Critério de aceitação:****
+**Critério de aceitação:**
 
- Cenário: Simplificação das instruções.
+ ``` gherkin
 Dado que existe uma receita cadastrada
  
 Quando o usuário visualizar as instruções
  
 Então o sistema deve exibir as instuções em linguagem simplificada. 
+```
 
 # RF3 
 **Checklist diário de medicamentos**
@@ -35,10 +38,12 @@ Então o sistema deve exibir as instuções em linguagem simplificada.
 * Classificação: Fincional
 * Referência: Usuário 1, Premissas.
 
-****Critério de aceitação:****
- 
+**Critério de aceitação:**
+
+ ``` gherkin
 Dado que o usuário possui medicamentos cadastrados
 
 Quando ele acessar o checklist diário
 
 Então o istsema deve exibir os medicamentos organizados por horário.
+```
