@@ -4,6 +4,11 @@
 * Classificação: Funcional 
 * Referência: Usuário 5, premissas. 
 
+ Cenário: Cadastro de receita com receita com dados corretos. 
+Dado que o usuário está na tela de cadastro 
+Quando ele preencher os dados da receita corretamente
+Então o sistema deve salvar a receita com sucess. 
+
 # RF2 
 **Simplificação das instruções**
 * O sistema deve apresentar as instruções da receita em linguagem simples e acessível.
