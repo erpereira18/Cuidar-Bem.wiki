@@ -9,9 +9,7 @@
  ``` gherkin
 
 Dado que o usuário está na tela de cadastro
- 
 Quando ele preencher os dados da receita corretamente
-
 Então o sistema deve salvar a receita com sucess.
 ```
 
@@ -26,9 +24,7 @@ Então o sistema deve salvar a receita com sucess.
 
  ``` gherkin
 Dado que existe uma receita cadastrada
- 
 Quando o usuário visualizar as instruções
- 
 Então o sistema deve exibir as instuções em linguagem simplificada. 
 ```
 
@@ -42,8 +38,34 @@ Então o sistema deve exibir as instuções em linguagem simplificada.
 
  ``` gherkin
 Dado que o usuário possui medicamentos cadastrados
-
 Quando ele acessar o checklist diário
-
 Então o istsema deve exibir os medicamentos organizados por horário.
+```
+
+# RF4 
+**Acompanhamento de medicamentos**
+* O sistema deve permitir que o usuário visualize os medicamentos já tomados e os pendentes ao longo do dia. 
+* Classificação: Funcional
+* Referência: Usuário 3, premissas. 
+
+**Critério de aceitação**
+
+``` gherkin
+Dado que existem medicamentos cadastrados para o dia 
+Quando o usuário acessar a lista de medicamentos
+Então o sistema deve exibir os medicamentos já tomados e os que ainda não foram tomados. 
+```
+
+# RF5
+**EXIBIÇÃO CLARA DAS INFORMAÇÕES**
+* O sistema deve apresentar as informações de forma clara e organizada para o usuário.
+* Classificação: Funcional 
+* Referência Usuário 4, premissas.
+
+**Critério de aceitação**
+
+```gherkin
+Dado que existem informações de medicamentos cadastrados
+Quando o usuário visualizar os dados no sistema 
+Então o sistema deve apresentar as informações de forma clara. 
 ```
