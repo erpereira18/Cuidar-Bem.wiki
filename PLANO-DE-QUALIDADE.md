@@ -63,3 +63,16 @@ Para validar o plano no ambiente prático da disciplina, serão utilizadas as se
 * **Testes Manuais de Rotas:** Procedimento sistemático de tentar forçar acessos indevidos no navegador para comprovar que os Middlewares de proteção estão bloqueando usuários anônimos.
 
 ---
+
+## 6. O que seria feito em um Cenário Real (Fora do Escopo da Disciplina)
+
+Como o nosso projeto é para uma disciplina da faculdade, nós temos limitações de tempo e não temos orçamento para contratar ferramentas pagas. Por isso, deixamos de fora do nosso escopo prático alguns métodos de validação que seriam obrigatórios em um aplicativo real no mercado:
+
+### 1. Testes Automatizados (Cypress ou Jest)
+* **Como seria na realidade:** No mercado, nós criaríamos robôs de testes automatizados. Toda vez que alguém do grupo atualizasse o código (na hora do git push), esses testes rodariam sozinhos para garantir que nenhuma tela nova quebrou as telas antigas (como o alarme de remédios). Na disciplina, não daria tempo de programar esses testes e o código do app ao mesmo tempo.
+
+### 2. Testes de Usabilidade com Idosos de Verdade
+* **Como seria na realidade:** O ideal para um app focado em idosos seria levá-los para um laboratório e gravar a reação deles mexendo no sistema para ajustar o tamanho das letras e botões com base nas dificuldades reais deles.
+
+### 3. Teste de Estresse do Servidor
+* **Como seria na realidade:** Um aplicativo de medicamentos precisa mandar alertas para milhares de pessoas exatamente no mesmo horário (ex: às 20h). Em uma empresa real, precisaríamos pagar por ferramentas em nuvem para simular 10 mil pessoas logadas ao mesmo tempo para ver se o servidor aguenta o tranco sem cair. Para a matéria, testamos o banco de dados localmente com poucos acessos.
