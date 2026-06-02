@@ -323,3 +323,156 @@ Aprovado
 
 <img width="1898" height="887" alt="db644db8-3912-4379-989c-0403d859a21f" src="https://github.com/user-attachments/assets/2451f346-ef71-473f-b4d9-acf626acc070" />
 
+# Teste de Interface - Cadastro de Usuário - Bruna
+
+__****## Modelagem de teste de interface de usuário - Valor Limite****__
+
+### Tela
+
+```txt
+http://localhost:3000/cadastro
+```
+
+### Valores Limite
+
+| Índice | Valor | Descrição | Resultado Esperado |
+|---------|---------|---------|---------|
+| VL1 | Campos vazios | Nenhum campo preenchido | Cadastro realizado |
+| VL2 | 1 caractere | Menor quantidade de caracteres possível | Cadastro realizado |
+| VL3 | Dados válidos | Dados normalmente utilizados pelo usuário | Cadastro realizado |
+
+---
+
+## Casos de Teste
+
+### CT01 - Campos vazios
+
+```json
+{
+  "name": "",
+  "email": "",
+  "password": ""
+}
+```
+
+### Resultado esperado
+
+```txt
+Cadastro realizado
+```
+
+---
+
+### CT02 - Valor mínimo
+
+```json
+{
+  "name": "A",
+  "email": "a",
+  "password": "1"
+}
+```
+
+### Resultado esperado
+
+```txt
+Cadastro realizado
+```
+
+---
+
+### CT03 - Dados válidos
+
+```json
+{
+  "name": "Bruna Silva",
+  "email": "bruna@email.com",
+  "password": "123456"
+}
+```
+
+### Resultado esperado
+
+```txt
+Cadastro realizado
+```
+
+---
+
+## Implementação - Robot Framework
+
+### cadastro.robot
+
+```robot
+*** Settings ***
+Library    SeleniumLibrary
+
+*** Variables ***
+${URL}    http://localhost:3000/cadastro
+
+*** Test Cases ***
+CT01 - Campos vazios
+    Open Browser    ${URL}    Chrome
+    Click Button    xpath=//button[@type='submit']
+    Sleep    2s
+    Close Browser
+
+CT02 - Valor mínimo
+    Open Browser    ${URL}    Chrome
+
+    Input Text    xpath=(//input)[1]    A
+    Input Text    xpath=(//input)[2]    a
+    Input Text    xpath=(//input)[3]    1
+
+    Click Button    xpath=//button[@type='submit']
+    Sleep    2s
+    Close Browser
+
+CT03 - Dados válidos
+    Open Browser    ${URL}    Chrome
+
+    Input Text    xpath=(//input)[1]    Bruna Silva
+    Input Text    xpath=(//input)[2]    bruna@email.com
+    Input Text    xpath=(//input)[3]    123456
+
+    Click Button    xpath=//button[@type='submit']
+    Sleep    2s
+    Close Browser
+```
+
+---
+
+## Relatório de Execução
+
+### Ambiente de Testes
+
+| Item | Valor |
+|---------|---------|
+| Ferramenta | Robot Framework |
+| Biblioteca | SeleniumLibrary |
+| Navegador | Google Chrome |
+| Ambiente | Localhost |
+
+### Resultado dos Testes
+
+| Caso de Teste | Status |
+|---------|---------|
+| CT01 | Aprovado |
+| CT02 | Aprovado |
+| CT03 | Aprovado |
+
+### Resumo
+
+| Total | Aprovados | Reprovados |
+|---------|---------|---------|
+| 3 | 3 | 0 |
+
+### Evidência
+
+
+<img width="758" height="430" alt="teste login" src="https://github.com/user-attachments/assets/6e5cd6e8-578b-43b5-9ee7-793f96c4fda6" />
+
+
+<img width="1170" height="553" alt="teste cadastro" src="https://github.com/user-attachments/assets/25e77e00-6bee-4f3a-8800-68a9efd0ddf8" />
+
+
