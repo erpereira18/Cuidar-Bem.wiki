@@ -10,14 +10,6 @@
 | F4 | Login | Senha incorreta aceita pelo sistema | Comprometimento da segurança | Erro na validação da senha | 10 | 2 | 2 | 40 | Teste de senha inválida |
 | F5 | Login | Acesso com campos vazios | Comportamento inesperado do sistema | Falta de validação dos campos obrigatórios | 9 | 4 | 2 | 72 | Teste de campos obrigatórios |
 
-### Legenda
-
-| Sigla | Significado |
-|---------|---------|
-| S | Severidade |
-| O | Ocorrência |
-| D | Detecção |
-| RPN | Risk Priority Number (S × O × D) |
 
 ---
 
@@ -106,18 +98,6 @@ A análise FMEA identificou os principais riscos relacionados ao cadastro e aute
 | TF4 | - | - | - | - | - | - | - | - | A | - |
 | TF5 | - | - | - | - | - | - | - | - | - | A |
 
----
-
-## Legenda
-
-| Símbolo | Significado |
-|---------|---------|
-| P | Pendente |
-| C | Em Construção |
-| I | Implementado |
-| A | Aprovado |
-| R | Reprovado |
-| - | Não se Aplica |
 
 ---
 
