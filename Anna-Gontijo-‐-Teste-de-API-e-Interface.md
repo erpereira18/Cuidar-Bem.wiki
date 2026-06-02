@@ -1,10 +1,10 @@
-API
+# API
 ***
 
-# 1. POST /medicamentos
+### # 1. POST /medicamentos
 Técnica: Valor Limite
 
-# 2.GET /medicamentos
+### # 2.GET /medicamentos
 Técnica: Particionamento de Equivalência
 
 ***
@@ -13,10 +13,10 @@ Técnica: Particionamento de Equivalência
 
 ***
 
-# 3.Cadastro de Medicamento
+### # 3.Cadastro de Medicamento
 Técnica: Valor Limite
 
-# 4.Listagem de Medicamentos
+### # 4.Listagem de Medicamentos
 Técnica: Cenários de Uso.
 
 > > # INICIANDO TESTES
