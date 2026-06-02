@@ -18,3 +18,9 @@ Técnica: Valor Limite
 
 # 4.Listagem de Medicamentos
 Técnica: Cenários de Uso.
+
+> > # INICIANDO TESTES
+
+## Evidência do CT01
+
+Request
