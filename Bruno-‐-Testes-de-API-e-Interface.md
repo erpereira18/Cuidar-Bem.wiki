@@ -114,7 +114,6 @@ Sistema retornou erro de autenticação conforme esperado.
 
 #### Evidência
 
-Inserir print do Postman (CT03).
 
 ---
 
@@ -190,7 +189,7 @@ Acesso ao sistema.
 
 ### Evidência
 
-Inserir print da tela de login.
+
 <img width="599" height="278" alt="teste1-robot" src="https://github.com/user-attachments/assets/356c0725-12bd-45f7-9fbe-20aa9f6dbd55" />
 
 <img width="821" height="679" alt="teste-robot" src="https://github.com/user-attachments/assets/61bfa358-e24c-4a3f-8d52-8edbe47cae4b" />
