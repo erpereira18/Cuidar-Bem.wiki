@@ -59,51 +59,125 @@ Título informado pelo usuário.
 </body>
 </html>
 
-<html>
-<body>
-<!--StartFragment--><h1 data-start="1713" data-end="1741">Teste API 2 – GET /rotinas</h1>
-<h2 data-start="1743" data-end="1754">Objetivo</h2>
-<p data-start="1756" data-end="1839">Verificar se o endpoint <code data-start="1780" data-end="1794">GET /rotinas</code> retorna corretamente as rotinas cadastradas.</p>
-<h2 data-start="1841" data-end="1860">Técnica de Teste</h2>
-<p data-start="1862" data-end="1897"><strong data-start="1862" data-end="1897">Particionamento de Equivalência</strong></p>
-<p data-start="1899" data-end="1939">Foram consideradas as seguintes classes:</p>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Classe | Tipo
--- | --
-Lista vazia | Válida
-Lista contendo uma rotina | Válida
-Lista contendo múltiplas rotinas | Válida
+.
 
-</div></div>
-<h2 data-start="2401" data-end="2428">Documentação do Endpoint</h2>
-<h3 data-start="2430" data-end="2440">Método</h3>
-<pre class="overflow-visible! px-0!" data-start="2442" data-end="2466"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>GET /rotinas</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
-<h3 data-start="2468" data-end="2475">URL</h3>
-<pre class="overflow-visible! px-0!" data-start="2477" data-end="2518"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>http://localhost:3001/rotinas</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
-<h3 data-start="2520" data-end="2528">Body</h3>
-<p data-start="2530" data-end="2541">Não possui.</p>
-<h2 data-start="2543" data-end="2579">Implementação do Teste no Postman</h2>
-<h3 data-start="2581" data-end="2592">Passo 1</h3>
-<p data-start="2594" data-end="2610">Abrir o Postman.</p>
-<h3 data-start="2612" data-end="2623">Passo 2</h3>
-<p data-start="2625" data-end="2651">Criar uma nova requisição.</p>
-<h3 data-start="2653" data-end="2664">Passo 3</h3>
-<p data-start="2666" data-end="2686">Selecionar o método:</p>
-<pre class="overflow-visible! px-0!" data-start="2688" data-end="2703"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>GET</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
-<h3 data-start="2705" data-end="2716">Passo 4</h3>
-<p data-start="2718" data-end="2732">Inserir a URL:</p>
-<pre class="overflow-visible! px-0!" data-start="2734" data-end="2775"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>http://localhost:3001/rotinas</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
-<h3 data-start="2777" data-end="2788">Passo 5</h3>
-<p data-start="2790" data-end="2809">Clicar em <strong data-start="2800" data-end="2808">Send</strong>.</p>
-<h2 data-start="2811" data-end="2824">Resultados</h2>
-<h3 data-start="2826" data-end="2855">Evidência 1 – Lista vazia</h3>
-<p data-start="2857" data-end="2891">Resposta obtida antes do cadastro:</p>
-<pre class="overflow-visible! px-0!" data-start="2893" data-end="2907"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>[]</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
-<h3 data-start="2909" data-end="2947">Evidência 2 – Lista com uma rotina</h3>
-<p data-start="2949" data-end="2981">Resposta obtida após o cadastro:</p>
-<pre class="overflow-visible! px-0!" data-start="2983" data-end="3058"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!"><div class="sticky bg-token-border-light"></div></div></div><div class="relative"><div class=""><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>[</span><br><span>  {</span><br><span>    "id": </span><span class="ͼy">1780418567856</span><span>,</span><br><span>    "titulo": </span><span class="ͼz">"Tomar água"</span><br><span>  }</span><br><span>]</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class=""></div></div></div></div></div></pre>
-<h3 data-start="3060" data-end="3073">Conclusão</h3>
-<p data-start="3075" data-end="3192">O endpoint retornou corretamente as rotinas cadastradas, atendendo às classes de equivalência previstas para o teste.</p>
-<!--EndFragment-->
-</body>
-</html>
+# Cadastro de Rotina
+
+**Integrante:** Ana Luíza
+
+**Técnica:** Tabela de Decisão
+
+## Modelagem
+
+| Condição / Regra | CT01 | CT02 |
+|------------------|------|------|
+| Acessar tela de rotinas | Sim | Sim |
+| Clicar em Nova rotina | Sim | Sim |
+| Exibir formulário | Sim | Sim |
+| Exibir botão Salvar | Não | Sim |
+| Resultado Esperado | Formulário exibido | Botão exibido |
+
+### CT01 - Deve abrir modal de cadastro de rotina
+
+Passos:
+1. Acessar a tela de rotinas.
+2. Clicar em Nova rotina.
+
+Resultado esperado:
+- Exibir formulário de cadastro.
+
+### CT02 - Deve exibir botão salvar rotina
+
+Passos:
+1. Acessar a tela de rotinas.
+2. Clicar em Nova rotina.
+
+Resultado esperado:
+- Exibir botão Salvar.
+
+## Implementação
+
+Ferramentas:
+- Robot Framework
+- SeleniumLibrary
+- Google Chrome
+
+Arquivo:
+cadastro_rotina.robot
+
+Comando:
+
+python -m robot backend\tests\robot\cadastro_rotina.robot
+
+## Resultados
+
+| Caso | Resultado Obtido | Status |
+|-------|-------|-------|
+| CT01 | ERR_CONNECTION_REFUSED | Falhou |
+| CT02 | ERR_CONNECTION_REFUSED | Falhou |
+
+## Evidências
+
+Arquivos gerados:
+- report.html
+- log.html
+- output.xml
+
+# Listagem de Rotinas
+
+**Integrante:** Ana Luíza
+
+**Técnica:** Cenários de Uso
+
+## Modelagem
+
+| Cenário | Resultado Esperado |
+|----------|----------|
+| CT01 | Exibir tela de rotinas |
+| CT02 | Exibir mensagem de lista vazia |
+
+### CT01 - Deve exibir tela de rotinas
+
+Passos:
+1. Acessar /rotinas
+
+Resultado esperado:
+- Exibir título Rotinas.
+
+### CT02 - Deve exibir mensagem de lista vazia
+
+Passos:
+1. Acessar /rotinas.
+2. Não possuir rotinas cadastradas.
+
+Resultado esperado:
+- Exibir "Nenhuma rotina".
+- Exibir mensagem de orientação ao usuário.
+
+## Implementação
+
+Ferramentas:
+- Robot Framework
+- SeleniumLibrary
+- Google Chrome
+
+Arquivo:
+listagem_rotina.robot
+
+Comando:
+
+python -m robot backend\tests\robot\listagem_rotina.robot
+
+## Resultados
+
+| Caso | Resultado Obtido | Status |
+|-------|-------|-------|
+| CT01 | ERR_CONNECTION_REFUSED | Falhou |
+| CT02 | ERR_CONNECTION_REFUSED | Falhou |
+
+## Evidências
+
+Arquivos gerados:
+- report.html
+- log.html
+- output.xml
