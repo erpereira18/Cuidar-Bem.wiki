@@ -371,3 +371,109 @@ O endpoint GET /medicamentos apresentou comportamento conforme esperado, retorna
 > > # INICIANDO TESTES 
 
 ## INTERFACE
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>UI Teste 01 - Relatório de Execução</h1><h2>Ambiente de Teste</h2>
+Item | Valor
+-- | --
+Ferramenta | Robot Framework
+Biblioteca | SeleniumLibrary
+Navegador | Google Chrome
+Ambiente | Localhost
+URL | http://localhost:3000/medicamentos
+Executor | Anna Luiza
+
+<h2>Conclusão</h2><p>Os testes automatizados de interface da tela de medicamentos foram executados com sucesso. A tela foi aberta corretamente e o modal de cadastro de novo medicamento foi exibido conforme esperado.</p></body></html><!--EndFragment-->
+</body>
+</html>
+
+***
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>UI Teste 02 - Modelagem</h1><h2>Tela Testada</h2>
+Item | Valor
+-- | --
+Tela | Listagem de Medicamentos
+URL | http://localhost:3000/medicamentos
+Técnica de Teste | Cenário de Uso
+Objetivo | Validar a exibição da tela e das funcionalidades disponíveis ao usuário
+
+<h2>Justificativa</h2><p>A técnica de Cenário de Uso foi aplicada para validar as principais ações executadas por um usuário ao acessar a funcionalidade de medicamentos.</p></body></html><!--EndFragment-->
+</body>
+</html>
+
+***
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>UI Teste 02 - Modelagem</h1><h2>Tela Testada</h2>
+Item | Valor
+-- | --
+Tela | Listagem de Medicamentos
+URL | http://localhost:3000/medicamentos
+Técnica de Teste | Cenário de Uso
+Objetivo | Validar a exibição da tela e das funcionalidades disponíveis ao usuário
+
+<h2>Justificativa</h2><p>A técnica de Cenário de Uso foi aplicada para validar as principais ações executadas por um usuário ao acessar a funcionalidade de medicamentos.</p></body></html><!--EndFragment-->
+</body>
+</html>
+***
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>UI Teste 02 - Implementação</h1><h2>Ferramentas Utilizadas</h2>
+Item | Valor
+-- | --
+Framework | Robot Framework
+Biblioteca | SeleniumLibrary
+Navegador | Google Chrome
+
+<h2>Arquivo de Teste</h2><pre><code class="language-text">tests/robot/listagem_medicamentos.robot
+</code></pre><h2>Código Implementado</h2><pre><code class="language-robot">*** Settings ***
+Library    SeleniumLibrary
+
+*** Variables ***
+${URL}        http://localhost:3000/medicamentos
+${BROWSER}    chrome
+
+*** Test Cases ***
+CT01 - Deve exibir a tela de listagem de medicamentos
+    Open Browser    ${URL}    ${BROWSER}
+    Maximize Browser Window
+    Page Should Contain    Medicamentos
+    Close Browser
+
+CT02 - Deve exibir botao para cadastrar novo medicamento
+    Open Browser    ${URL}    ${BROWSER}
+    Maximize Browser Window
+    Page Should Contain Button    + Novo
+    Close Browser
+</code></pre><h2>Comando de Execução</h2><pre><code class="language-powershell">python -m robot tests\robot\listagem_medicamentos.robot
+</code></pre></body></html><!--EndFragment-->
+</body>
+</html>
+
+***
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>UI Teste 02 - Relatório de Execução</h1><h2>Ambiente de Teste</h2>
+Item | Valor
+-- | --
+Ferramenta | Robot Framework
+Biblioteca | SeleniumLibrary
+Navegador | Google Chrome
+Ambiente | Localhost
+URL | http://localhost:3000/medicamentos
+Executor | Anna Luiza
+
+<h2>Saída da Execução</h2><pre><code class="language-text">Listagem Medicamentos
+
+CT01 - Deve exibir a tela de listagem de medicamentos | PASS |
+CT02 - Deve exibir botao para cadastrar novo medicamento | PASS |
+
+2 tests, 2 passed, 0 failed
+</code></pre><h2>Conclusão</h2><p>Os testes automatizados da funcionalidade de listagem de medicamentos foram executados com sucesso, validando a exibição da tela e das ações disponíveis ao usuário.</p></body></html><!--EndFragment-->
+</body>
+</html>
+
+
+***
