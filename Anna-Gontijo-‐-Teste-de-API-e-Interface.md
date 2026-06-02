@@ -190,3 +190,115 @@ Inserir captura de tela da execução realizada no Postman contendo:
 ## Conclusão
 
 O endpoint POST /medicamentos apresentou comportamento conforme esperado, cadastrando corretamente o medicamento informado e retornando um identificador único para o registro criado.
+
+***
+[
+    {
+        "id": 1780358734771,
+        "nome": "Paracetamol"
+    },
+    {
+        "id": 1780360027474,
+        "nome": "Paracetamol"
+    }
+]
+
+
+***
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>API Teste 02 - Documentação do Endpoint</h1><h2>Informações Gerais</h2>
+Item | Valor
+-- | --
+Método | GET
+Endpoint | /medicamentos
+URL Base | http://localhost:3001
+Body | Não aplicável
+
+</body></html><!--EndFragment-->
+</body>
+</html># API Teste 02 - Documentação do Endpoint
+
+## Informações Gerais
+
+| Item     | Valor                 |
+| -------- | --------------------- |
+| Método   | GET                   |
+| Endpoint | /medicamentos         |
+| URL Base | http://localhost:3001/ |
+| Body     | Não aplicável         |
+
+## Descrição
+
+Responsável por listar todos os medicamentos cadastrados no sistema.
+
+## Requisição
+
+Este endpoint não exige envio de body.
+
+## Exemplo de Requisição
+
+GET http://localhost:3001/medicamentos
+
+## Exemplo de Resposta
+
+```json
+[
+  {
+    "id": 1780358734771,
+    "nome": "Paracetamol"
+  },
+  {
+    "id": 1780360027474,
+    "nome": "Paracetamol"
+  }
+]
+```
+
+## Campos da Resposta
+
+| Campo | Tipo   | Descrição                          |
+| ----- | ------ | ---------------------------------- |
+| id    | Number | Identificador único do medicamento |
+| nome  | String | Nome do medicamento cadastrado     |
+
+
+***
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>API Teste 02 - Implementação no Postman</h1><h2>Configuração da Requisição</h2>
+Item | Valor
+-- | --
+Método | GET
+URL | http://localhost:3001/medicamentos
+Body | Não aplicável
+
+<h2>Passo a Passo</h2><ol><li><p>Abrir o Postman.</p></li><li><p>Criar uma nova requisição.</p></li><li><p>Selecionar o método GET.</p></li><li><p>Informar a URL: <a href="http://localhost:3001/medicamentos">http://localhost:3001/medicamentos</a>.</p></li><li><p>Clicar em Send.</p></li><li><p>Verificar se a resposta retornada é uma lista.</p></li></ol><h2>Script de Validação</h2><pre><code class="language-javascript">pm.test("Status Code deve ser 200", function () {
+    pm.response.to.have.status(200);
+});
+
+pm.test("Resposta deve ser uma lista", function () {
+    const resposta = pm.response.json();
+    pm.expect(resposta).to.be.an("array");
+});
+
+pm.test("Lista deve conter mais de um medicamento", function () {
+    const resposta = pm.response.json();
+    pm.expect(resposta.length).to.be.above(1);
+});
+
+pm.test("Medicamentos devem possuir id e nome", function () {
+    const resposta = pm.response.json();
+
+    resposta.forEach(function (medicamento) {
+        pm.expect(medicamento).to.have.property("id");
+        pm.expect(medicamento).to.have.property("nome");
+    });
+});
+</code></pre></body></html><!--EndFragment-->
+</body>
+</html>
+
+
+***
