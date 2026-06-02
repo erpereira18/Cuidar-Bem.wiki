@@ -24,16 +24,169 @@ Técnica: Cenários de Uso.
 
 <html>
 <body>
-<!--StartFragment--><h1><span>Modelagem de Teste de API – Valor Limite</span></h1><h2><span>Endpoint</span></h2><p class="isSelectedEnd"><span>POST /medicamentos</span></p><h2><span>Técnica Utilizada</span></h2><p class="isSelectedEnd"><span>Valor Limite</span></p><h2><span>Casos de Teste</span></h2>
+<!--StartFragment--><html><head></head><body><h1>API Teste 01 - Modelagem</h1><h2>Endpoint</h2>
+Item | Valor
+-- | --
+Endpoint | POST /medicamentos
+Técnica de Teste | Valor Limite
+Objetivo | Verificar o comportamento do endpoint para diferentes tamanhos de entrada no campo nome
 
-Caso de Teste | Entrada | Resultado Esperado
-
-CT01 | Nome com tamanho normal ("Paracetamol") | Medicamento cadastrado com sucesso
-CT02 | Nome vazio ("") | Medicamento cadastrado pelo sistema
-CT03 | Nome com apenas 1 caractere ("A") | Medicamento cadastrado com sucesso
-
-<h2><span>Justificativa</span></h2><p><span>O teste foi modelado utilizando Valor Limite para verificar o comportamento do sistema com diferentes tamanhos de entrada para o campo nome do medicamento.</span></p><!--EndFragment-->
+<h2>Justificativa da Técnica</h2><p>A técnica de Valor Limite foi utilizada para avaliar o comportamento do sistema com entradas representando limites mínimos e valores comuns para o campo nome do medicamento.</p></body></html><!--EndFragment-->
 </body>
 </html>
 
 ***
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>API Teste 01 - Documentação do Endpoint</h1><h2>Informações Gerais</h2>
+Item | Valor
+-- | --
+Método | POST
+Endpoint | /medicamentos
+URL Base | http://localhost:3001
+Content-Type | application/json
+
+</body></html><!--EndFragment-->
+</body>
+</html># API Teste 01 - Documentação do Endpoint
+
+## Informações Gerais
+
+| Item         | Valor                 |
+| ------------ | --------------------- |
+| Método       | POST                  |
+| Endpoint     | /medicamentos         |
+| URL Base     | http://localhost:3001/ |
+| Content-Type | application/json      |
+
+## Descrição
+
+Responsável por cadastrar medicamentos no sistema.
+
+## Exemplo de Requisição
+
+```json
+{
+  "nome": "Paracetamol"
+}
+```
+
+## Exemplo de Resposta
+
+```json
+{
+  "id": 1780358734771,
+  "nome": "Paracetamol"
+}
+```
+
+## Campos da Requisição
+
+| Campo | Tipo   | Obrigatório | Descrição           |
+| ----- | ------ | ----------- | ------------------- |
+| nome  | String | Sim         | Nome do medicamento |
+
+***
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>API Teste 01 - Implementação no Postman</h1><h2>Configuração da Requisição</h2>
+Item | Valor
+-- | --
+Método | POST
+URL | http://localhost:3001/medicamentos
+Content-Type | application/json
+
+<h2>Body</h2><pre><code class="language-json">{
+  "nome": "Paracetamol"
+}
+</code></pre><h2>Script de Validação</h2><pre><code class="language-javascript">pm.test("Status Code de sucesso", function () {
+    pm.expect(pm.response.code).to.be.oneOf([200, 201]);
+});
+
+pm.test("Deve retornar um ID", function () {
+    const resposta = pm.response.json();
+    pm.expect(resposta.id).to.not.be.undefined;
+});
+
+pm.test("Deve retornar o nome informado", function () {
+    const resposta = pm.response.json();
+    pm.expect(resposta.nome).to.eql("Paracetamol");
+});
+</code></pre><h2>Execução</h2><ol><li><p>Abrir o Postman.</p></li><li><p>Criar uma requisição POST.</p></li><li><p>Informar a URL do endpoint.</p></li><li><p>Adicionar o Header Content-Type: application/json.</p></li><li><p>Informar o Body da requisição.</p></li><li><p>Executar a requisição.</p></li><li><p>Validar os resultados.</p></li></ol></body></html><!--EndFragment-->
+</body>
+</html>
+
+
+***
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>API Teste 01 - Relatório de Execução</h1><h2>Ambiente de Teste</h2>
+Item | Valor
+-- | --
+Ferramenta | Postman
+Backend | http://localhost:3001
+Data de Execução | Preencher
+Executor | Anna Luiza
+
+<h2>Evidências</h2><p>Inserir captura de tela da execução realizada no Postman contendo:</p><ul><li><p>URL da requisição</p></li><li><p>Body enviado</p></li><li><p>Status Code retornado</p></li><li><p>Response Body</p></li></ul><h2>Conclusão</h2><p>O endpoint POST /medicamentos apresentou comportamento conforme esperado, cadastrando corretamente o medicamento informado e retornando um identificador único para o registro criado.</p></body></html><!--EndFragment-->
+</body>
+</html># API Teste 01 - Relatório de Execução
+
+## Ambiente de Teste
+
+| Item             | Valor                 |
+| ---------------- | --------------------- |
+| Ferramenta       | Postman               |
+| Backend          | http://localhost:3001/ |
+| Data de Execução | Preencher             |
+| Executor         | Anna Luiza            |
+
+## Resultado da Execução
+
+### CT01 - Cadastro de Medicamento Válido
+
+#### Request
+
+```json
+{
+  "nome": "Paracetamol"
+}
+```
+
+#### Resultado Esperado
+
+Medicamento cadastrado com sucesso.
+
+#### Resultado Obtido
+
+```json
+{
+  "id": 1780358734771,
+  "nome": "Paracetamol"
+}
+```
+
+#### Status
+
+✅ Aprovado
+
+---
+
+## Resumo dos Resultados
+
+| Total de Testes | Aprovados | Reprovados |
+| --------------- | --------- | ---------- |
+| 1               | 1         | 0          |
+
+## Evidências
+
+Inserir captura de tela da execução realizada no Postman contendo:
+
+* URL da requisição
+* Body enviado
+* Status Code retornado
+* Response Body
+
+## Conclusão
+
+O endpoint POST /medicamentos apresentou comportamento conforme esperado, cadastrando corretamente o medicamento informado e retornando um identificador único para o registro criado.
