@@ -302,3 +302,69 @@ pm.test("Medicamentos devem possuir id e nome", function () {
 
 
 ***
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>API Teste 02 - Relatório de Execução</h1><h2>Ambiente de Teste</h2>
+Item | Valor
+-- | --
+Ferramenta | Postman
+Backend | http://localhost:3001
+Endpoint | GET /medicamentos
+Data de Execução | Preencher
+Executor | Anna Luiza
+
+<h2>Conclusão</h2><p>O endpoint GET /medicamentos apresentou comportamento conforme esperado, retornando corretamente a lista de medicamentos cadastrados no sistema.</p></body></html><!--EndFragment-->
+</body>
+</html># API Teste 02 - Relatório de Execução
+
+## Ambiente de Teste
+
+| Item             | Valor                 |
+| ---------------- | --------------------- |
+| Ferramenta       | Postman               |
+| Backend          | http://localhost:3001/ |
+| Endpoint         | GET /medicamentos     |
+| Data de Execução | Preencher             |
+| Executor         | Anna Luiza            |
+
+## Caso de Teste Executado
+
+| Caso de Teste | Partição                           | Resultado Esperado                | Resultado Obtido                  | Status   |
+| ------------- | ---------------------------------- | --------------------------------- | --------------------------------- | -------- |
+| CT01          | P3 - Lista com vários medicamentos | Retornar lista com mais de 1 item | Retornou lista com 2 medicamentos | Aprovado |
+
+## Response Body
+
+```json
+[
+  {
+    "id": 1780358734771,
+    "nome": "Paracetamol"
+  },
+  {
+    "id": 1780360027474,
+    "nome": "Paracetamol"
+  }
+]
+```
+
+## Resumo dos Resultados
+
+| Total de Testes | Aprovados | Reprovados |
+| --------------- | --------- | ---------- |
+| 1               | 1         | 0          |
+
+## Evidências
+
+Inserir captura de tela da execução realizada no Postman contendo:
+
+| Evidência           | Descrição                                                 |
+| ------------------- | --------------------------------------------------------- |
+| Print da requisição | Deve mostrar a URL GET http://localhost:3001/medicamentos |
+| Print da resposta   | Deve mostrar o Status Code 200 e o JSON retornado         |
+
+## Conclusão
+
+O endpoint GET /medicamentos apresentou comportamento conforme esperado, retornando corretamente a lista de medicamentos cadastrados no sistema.
+
+***
