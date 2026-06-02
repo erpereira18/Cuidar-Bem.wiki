@@ -1,117 +1,97 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Análise e Controle de Risco de Produto</h1><h2>Tabela FMEA</h2>
-ID | Função | Modo de Falha | Efeito | Causa | S | O | D | RPN | Ação
--- | -- | -- | -- | -- | -- | -- | -- | -- | --
-F1 | Cadastrar medicamento | Nome não informado | Medicamento sem identificação | Falta de validação | 8 | 6 | 4 | 192 | Validar campo nome
-F2 | Cadastrar medicamento | Nome duplicado | Duplicidade de registros | Ausência de verificação | 6 | 5 | 5 | 150 | Verificar existência prévia
-F3 | Listar medicamentos | Lista vazia incorretamente | Usuário não visualiza registros | Erro na consulta | 7 | 3 | 4 | 84 | Testar retorno da API
-F4 | Cadastrar medicamento | Dados não persistidos | Perda de informação | Falha no armazenamento | 9 | 4 | 4 | 144 | Validar gravação após cadastro
-F5 | Consultar medicamentos | Medicamento não exibido | Informação indisponível | Falha de recuperação | 8 | 3 | 4 | 96 | Testar listagem após cadastro
+# Análise e Controle de Risco de Produto
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+## Tabela FMEA
 
-***
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Matriz FMEA</h1>
-Severidade \ Ocorrência | Baixa (1-3) | Média (4-6) | Alta (7-10)
--- | -- | -- | --
-Alta (8-10) | F5 | F1, F4 | -
-Média (5-7) | F3 | F2 | -
-Baixa (1-4) | - | - | -
+| ID | Função do Produto | Modo de Falha | Efeito da Falha | Possível Causa | S | O | D | RPN | Ação Recomendada |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| F1 | Cadastrar medicamento | Nome do medicamento não informado | Medicamento fica sem identificação | Falta de validação do campo nome | 8 | 6 | 4 | 192 | Criar teste para cadastro com nome vazio |
+| F2 | Cadastrar medicamento | Medicamento duplicado | Usuário pode visualizar registros repetidos | Ausência de verificação de duplicidade | 6 | 5 | 5 | 150 | Criar teste para cadastro de medicamento repetido |
+| F3 | Listar medicamentos | Lista retorna vazia mesmo com registros | Usuário não consegue visualizar medicamentos cadastrados | Falha no retorno da API | 7 | 3 | 4 | 84 | Criar teste de listagem após cadastro |
+| F4 | Cadastrar medicamento | Medicamento não é persistido | Informação cadastrada é perdida | Falha no armazenamento dos dados | 9 | 4 | 4 | 144 | Criar teste para cadastrar e consultar o medicamento |
+| F5 | Consultar medicamentos | Medicamento cadastrado não aparece na listagem | Usuário não consegue confirmar o cadastro | Falha na recuperação dos dados | 8 | 3 | 4 | 96 | Criar teste para validar exibição na listagem |
 
-<h2>Riscos Prioritários</h2><ol><li><p>F1 - Nome não informado</p></li><li><p>F2 - Nome duplicado</p></li><li><p>F4 - Dados não persistidos</p></li></ol></body></html><!--EndFragment-->
-</body>
-</html>
+## Legenda
+
+| Campo | Significado |
+|---|---|
+| S | Severidade |
+| O | Ocorrência |
+| D | Detecção |
+| RPN | Severidade × Ocorrência × Detecção |
+
+## Matriz FMEA
+
+| Severidade / Ocorrência | Baixa | Média | Alta |
+|---|---|---|---|
+| Alta | F5 | F1, F4 | - |
+| Média | F3 | F2 | - |
+| Baixa | - | - | - |
+
+## Riscos Prioritários
+
+| Prioridade | Modo de Falha | RPN |
+|---|---|---:|
+| 1 | F1 - Nome do medicamento não informado | 192 |
+| 2 | F2 - Medicamento duplicado | 150 |
+| 3 | F4 - Medicamento não é persistido | 144 |
+
 
 ***
 # Controle de Risco
 
-## TF1
-
-Modo de Falha Controlado:
-F1
-
-Descrição:
-Cadastrar medicamento com nome vazio.
-
-Resultado esperado:
-Sistema impedir cadastro.
-
----
-
-## TF2
-
-Modo de Falha Controlado:
-F2
-
-Descrição:
-Cadastrar medicamento já existente.
-
-Resultado esperado:
-Sistema identificar duplicidade.
-
----
-
-## TF3
-
-Modo de Falha Controlado:
-F3
-
-Descrição:
-Consultar medicamentos sem registros cadastrados.
-
-Resultado esperado:
-Retornar lista vazia.
-
----
-
-## TF4
-
-Modo de Falha Controlado:
-F4
-
-Descrição:
-Cadastrar medicamento e consultar posteriormente.
-
-Resultado esperado:
-Registro deve permanecer disponível.
-
----
-
-## TF5
-
-Modo de Falha Controlado:
-F5
-
-Descrição:
-Cadastrar medicamento e validar exibição na listagem.
-
-Resultado esperado:
-Medicamento deve aparecer na consulta.
+| Teste | Modo de Falha Controlado | Descrição do Teste | Resultado Esperado |
+|---|---|---|---|
+| TF1 | F1 | Cadastrar medicamento com o campo nome vazio | O sistema deve impedir ou evidenciar o comportamento inadequado |
+| TF2 | F2 | Cadastrar o mesmo medicamento mais de uma vez | O sistema deve identificar ou evidenciar duplicidade |
+| TF3 | F3 | Consultar a lista de medicamentos após cadastro | A lista deve retornar os medicamentos cadastrados |
+| TF4 | F4 | Cadastrar medicamento e consultar novamente em seguida | O medicamento deve permanecer disponível |
+| TF5 | F5 | Cadastrar medicamento e verificar se aparece na listagem | O medicamento deve ser exibido corretamente |
 
 ***
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Monitoramento: Rastreabilidade</h1>
-Teste | R1 | R2 | R3 | R4 | R5 | F1 | F2 | F3 | F4 | F5
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-T1 | A | - | - | - | - | - | - | - | - | -
-T2 | - | A | - | - | - | - | - | - | - | -
-T3 | - | - | A | - | - | - | - | - | - | -
-T4 | - | - | - | A | - | - | - | - | - | -
-T5 | - | - | - | - | A | - | - | - | - | -
-TF1 | - | - | - | - | - | A | - | - | - | -
-TF2 | - | - | - | - | - | - | A | - | - | -
-TF3 | - | - | - | - | - | - | - | A | - | -
-TF4 | - | - | - | - | - | - | - | - | A | -
-TF5 | - | - | - | - | - | - | - | - | - | A
+# Monitoramento: Rastreabilidade
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+## Requisitos
 
-***
+| ID | Requisito |
+|---|---|
+| R1 | O sistema deve permitir cadastrar medicamentos |
+| R2 | O sistema deve permitir listar medicamentos |
+| R3 | O sistema deve exibir a tela de medicamentos |
+| R4 | O sistema deve permitir abrir o modal de novo medicamento |
+| R5 | O sistema deve exibir o botão de cadastro de medicamento |
+
+## Modos de Falha
+
+| ID | Modo de Falha |
+|---|---|
+| F1 | Nome do medicamento não informado |
+| F2 | Medicamento duplicado |
+| F3 | Lista retorna vazia mesmo com registros |
+| F4 | Medicamento não é persistido |
+| F5 | Medicamento cadastrado não aparece na listagem |
+
+## Matriz de Rastreabilidade
+
+| Teste | R1 | R2 | R3 | R4 | R5 | F1 | F2 | F3 | F4 | F5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| T1 | A | - | - | - | - | - | - | - | - | - |
+| T2 | - | A | - | - | - | - | - | - | - | - |
+| T3 | - | - | A | - | - | - | - | - | - | - |
+| T4 | - | - | - | A | - | - | - | - | - | - |
+| T5 | - | - | - | - | A | - | - | - | - | - |
+| TF1 | - | - | - | - | - | A | - | - | - | - |
+| TF2 | - | - | - | - | - | - | A | - | - | - |
+| TF3 | - | - | - | - | - | - | - | A | - | - |
+| TF4 | - | - | - | - | - | - | - | - | A | - |
+| TF5 | - | - | - | - | - | - | - | - | - | A |
+
+## Legenda
+
+| Estado | Significado |
+|---|---|
+| P | Pendente |
+| C | Em construção |
+| I | Implementado |
+| A | Aprovado |
+| R | Reprovado |
+| - | Não se aplica |
