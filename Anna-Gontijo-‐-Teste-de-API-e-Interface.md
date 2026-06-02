@@ -368,3 +368,6 @@ Inserir captura de tela da execução realizada no Postman contendo:
 O endpoint GET /medicamentos apresentou comportamento conforme esperado, retornando corretamente a lista de medicamentos cadastrados no sistema.
 
 ***
+> > # INICIANDO TESTES 
+
+## INTERFACE
