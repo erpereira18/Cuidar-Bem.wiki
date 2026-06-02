@@ -63,7 +63,7 @@ Content-Type | application/json
 
 Responsável por cadastrar medicamentos no sistema.
 
-## Exemplo de Requisição
+## Requisição
 
 ```json
 {
@@ -71,7 +71,7 @@ Responsável por cadastrar medicamentos no sistema.
 }
 ```
 
-## Exemplo de Resposta
+## Resposta
 
 ```json
 {
@@ -121,12 +121,12 @@ pm.test("Deve retornar o nome informado", function () {
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>API Teste 01 - Relatório de Execução</h1><h2>Ambiente de Teste</h2>
-Item | Valor
--- | --
-Ferramenta | Postman
-Backend | http://localhost:3001
+Item             | Valor
+-----------------| ---------------------
+Ferramenta       | Postman
+Backend          | http://localhost:3001
 Data de Execução | Preencher
-Executor | Anna Luiza
+Executor         | Anna Luiza
 
 <h2>Evidências</h2><p>Inserir captura de tela da execução realizada no Postman contendo:</p><ul><li><p>URL da requisição</p></li><li><p>Body enviado</p></li><li><p>Status Code retornado</p></li><li><p>Response Body</p></li></ul><h2>Conclusão</h2><p>O endpoint POST /medicamentos apresentou comportamento conforme esperado, cadastrando corretamente o medicamento informado e retornando um identificador único para o registro criado.</p></body></html><!--EndFragment-->
 </body>
@@ -355,13 +355,14 @@ Executor | Anna Luiza
 | 1               | 1         | 0          |
 
 ## Evidências
+![alt](u
+<img width="1023" height="648" alt="Captura de tela 2026-06-01 233408" src="https://github.com/user-attachments/assets/3923892f-9c08-4745-abe6-10fe7126b964" />
+<img width="1023" height="649" alt="Captura de tela 2026-06-01 233328" src="https://github.com/user-attachments/assets/a902daac-296f-4c62-8653-33de8043fc6d" />
+rl)
 
-Inserir captura de tela da execução realizada no Postman contendo:
+![POST Medicamentos](caminho-da-imagem-post)
 
-| Evidência           | Descrição                                                 |
-| ------------------- | --------------------------------------------------------- |
-| Print da requisição | Deve mostrar a URL GET http://localhost:3001/medicamentos |
-| Print da resposta   | Deve mostrar o Status Code 200 e o JSON retornado         |
+![GET Medicamentos](caminho-da-imagem-get)
 
 ## Conclusão
 
