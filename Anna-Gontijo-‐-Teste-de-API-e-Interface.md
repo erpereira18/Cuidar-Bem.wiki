@@ -455,8 +455,11 @@ CT02 - Deve exibir botao para cadastrar novo medicamento
 ***
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>UI Teste 02 - Relatório de Execução</h1><h2>Ambiente de Teste</h2>
-Item | Valor
+| item      | valor           | 
+| -----     | ------          | 
+| Framework | Robot Framework | 
+| Biblioteca| SeleniumLibrary | 
+| Navegador | Google Chrome   |
 -- | --
 Ferramenta | Robot Framework
 Biblioteca | SeleniumLibrary
