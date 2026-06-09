@@ -63,7 +63,7 @@ Esta página centraliza a modelagem dos 30 casos de teste do sistema, distribuí
 
 ---
 
-### 🔹 2. Análise de Valor de Borda (AVB) - 10 Casos de Teste
+### 🔹 2. Análise de Valor de Borda (BVA) - 10 Casos de Teste
 
 #### [CT-AVB-01] Limite Mínimo de Idade no Perfil (Integrante 1)
 * **Referência:** Requisito R3 (Tela de Perfil)
