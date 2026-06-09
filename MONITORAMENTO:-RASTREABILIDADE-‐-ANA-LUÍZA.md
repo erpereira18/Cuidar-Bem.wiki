@@ -1,7 +1,5 @@
 # Monitoramento: Rastreabilidade
 
-Esta página apresenta a **Matriz de Rastreabilidade** do nosso projeto de auxílio à saúde e medicamentos para idosos. Como o grupo é composto por 5 integrantes, a matriz possui uma linha para cada teste, totalizando 25 testes de aceite e 25 testes de controle de falhas (5 de cada por integrante), mapeados com os requisitos do sistema (R) e modos de falha (F).
-
 ---
 
 ## 1. Identificadores de Referência
