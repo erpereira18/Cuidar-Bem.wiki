@@ -83,7 +83,7 @@ Sistema retornou erro de autenticação conforme esperado.
 
 #### Evidência
 
-Inserir print do Postman (CT02).
+
 
 ---
 
