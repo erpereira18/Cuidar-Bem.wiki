@@ -39,7 +39,7 @@ Usuário cadastrado com sucesso.
 
 #### Evidência
 
-Inserir print do Postman.
+
 
 
 ### 2. POST /auth/login
